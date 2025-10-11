@@ -250,7 +250,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, type: "spring", stiffness: 100 }}
             viewport={{ once: true }}
-            className="bg-[#0d1117]/80 backdrop-blur-md border border-white/10 rounded-xl shadow-2xl overflow-hidden"
+            className="bg-[#0d1117]/80 backdrop-blur-md border border-white/10 rounded-md shadow-2xl overflow-hidden"
             style={{ boxShadow: "0 8px 32px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05) inset" }}
           >
             <div className="bg-gradient-to-r from-[#1e3a8a]/70 to-[#1e293b]/70 backdrop-blur-md px-6 py-4 border-b border-white/10">
@@ -273,7 +273,7 @@ export default function Contact() {
                     stiffness: 300, 
                     damping: 15 
                   }}
-                  className="bg-gradient-to-br from-emerald-900/30 to-emerald-800/30 backdrop-blur-md border border-emerald-500/20 rounded-xl p-6 mb-6 shadow-lg"
+                  className="bg-gradient-to-br from-emerald-900/30 to-emerald-800/30 backdrop-blur-md border border-emerald-500/20 rounded-md p-6 mb-6 shadow-lg"
                 >
                   <div className="flex flex-col items-center gap-4 text-center">
                     <div className="relative">
@@ -488,7 +488,7 @@ export default function Contact() {
                   transition={{ duration: 0.4 }}
                   className="mb-4 overflow-hidden"
                 >
-                  <div className="backdrop-blur-md rounded-lg border border-white/10 overflow-hidden shadow-md scale-95">
+                  <div className="backdrop-blur-md rounded-md border border-white/10 overflow-hidden shadow-md scale-95">
                     <div className="bg-gradient-to-r from-[#1e3a8a]/70 to-[#1e293b]/70 px-3 py-1.5 border-b border-white/10 flex items-center gap-1.5">
                       <svg xmlns="http://www.w3.org/2000/svg" className="h-3 w-3 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -500,7 +500,7 @@ export default function Contact() {
                         <motion.div 
                           initial={{ opacity: 0 }}
                           animate={{ opacity: 1 }}
-                          className="flex items-center gap-2 bg-emerald-900/20 border border-emerald-500/20 rounded-lg p-2"
+                          className="flex items-center gap-2 bg-emerald-900/20 border border-emerald-500/20 rounded-md p-2"
                         >
                           <div className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gradient-to-br from-emerald-400 to-green-500 text-white shadow-md shadow-emerald-500/20">
                             <svg xmlns="http://www.w3.org/2000/svg" className="h-3 w-3" viewBox="0 0 20 20" fill="currentColor">
@@ -516,7 +516,7 @@ export default function Contact() {
                         <motion.div 
                           initial={{ opacity: 0 }}
                           animate={{ opacity: 1 }}
-                          className="flex items-center gap-2 bg-blue-900/20 border border-blue-500/20 rounded-lg p-2"
+                          className="flex items-center gap-2 bg-blue-900/20 border border-blue-500/20 rounded-md p-2"
                         >
                           <div className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gradient-to-br from-blue-400 to-indigo-500 text-white shadow-md shadow-blue-500/20">
                             <motion.div
@@ -537,7 +537,7 @@ export default function Contact() {
                         <motion.div 
                           initial={{ opacity: 0 }}
                           animate={{ opacity: 1 }}
-                          className="flex items-center gap-2 bg-rose-900/20 border border-rose-500/20 rounded-lg p-2"
+                          className="flex items-center gap-2 bg-rose-900/20 border border-rose-500/20 rounded-md p-2"
                         >
                           <div className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gradient-to-br from-rose-400 to-red-500 text-white shadow-md shadow-rose-500/20">
                             <svg xmlns="http://www.w3.org/2000/svg" className="h-3 w-3" viewBox="0 0 20 20" fill="currentColor">
