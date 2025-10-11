@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, Phone, MapPin, Heart, ArrowUp } from 'lucide-react';
+import { Github, Linkedin, Mail, Phone, MapPin, ArrowUp } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -206,8 +206,6 @@ export default function Footer() {
               className="flex items-center gap-2 text-gray-400 text-sm"
             >
               <span>© {currentYear} sumith v suvarna.</span>
-              <Heart className="w-4 h-4 text-red-400 animate-pulse" />
-              <span></span>
             </motion.div>
 
             <motion.div
