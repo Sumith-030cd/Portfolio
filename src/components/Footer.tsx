@@ -205,9 +205,9 @@ export default function Footer() {
               viewport={{ once: true }}
               className="flex items-center gap-2 text-gray-400 text-sm"
             >
-              <span>© {currentYear} Your Name. Made with</span>
+              <span>© {currentYear} sumith v suvarna.</span>
               <Heart className="w-4 h-4 text-red-400 animate-pulse" />
-              <span>and dedication</span>
+              <span></span>
             </motion.div>
 
             <motion.div
