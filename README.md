@@ -1,6 +1,6 @@
 # Portfolio Website
 
-A modern, responsive portfolio website built with Next.js, featuring a dark GitHub-inspired theme, smooth animations, and professional design.
+A modern, responsive portfolio website built with Next.js, featuring a dark GitHub-inspired theme, smooth animations, interactive contact form with email verification, and professional design.
 
 ## 🚀 Features
 
